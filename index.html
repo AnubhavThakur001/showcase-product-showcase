@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShowCase — discover, compare and save thoughtfully selected products.">
+  <title>ShowCase | Product Discovery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Curated finds. Better choices. <span>Explore the collection →</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ShowCase home"><span class="brand-mark">S</span><span>showcase<span class="brand-dot">.</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#catalog" class="nav-link">Discover</a>
+      <a href="#categories" class="nav-link">Categories</a>
+      <a href="#brands" class="nav-link">Brands</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+      <button class="icon-btn" id="openWishlist" aria-label="Open wishlist" title="Wishlist">♡<span class="count" id="wishCount">0</span></button>
+      <button class="login-btn" id="loginOpen">Sign in <span>↗</span></button>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a><a href="#catalog">Discover</a><a href="#categories">Categories</a><a href="#brands">Brands</a><a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE ART OF DISCOVERY</div>
+        <h1>Find things<br>that <em>fit your life.</em></h1>
+        <p class="hero-text">A thoughtfully curated collection of everyday essentials, standout tech and little things that make a difference.</p>
+        <div class="hero-buttons">
+          <a class="primary-btn" href="#catalog">Explore collection <span>↗</span></a>
+          <a class="text-btn" href="#categories">Browse categories <span>→</span></a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><i>J</i><i>M</i><i>A</i><i>+</i></div><span><b>Curated for you</b><small>Discover something new today</small></span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-label label-top">EDITOR'S PICK <b>01 / 06</b></div>
+        <div class="hero-product">
+          <div class="hero-product-glow"></div>
+          <img src="assets/hero-wireless-headphones.jpg" alt="Black wireless over-ear headphones">
+          <div class="hero-product-tag"><span>✦</span> Sound, reimagined</div>
+        </div>
+        <div class="floating-note"><span class="note-icon">✧</span><div><b>Made to stand out</b><small>Our weekly edit</small></div></div>
+        <div class="hero-index">S / 2026</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>THOUGHTFUL FINDS</span><i></i><span>DESIGNED FOR EVERYDAY</span><i></i><span>QUALITY OVER QUANTITY</span><i></i><span>YOUR NEXT FAVORITE THING</span>
+    </section>
+
+    <section class="section-wrap category-section" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">EXPLORE BY INTEREST</div><h2>What are you <em>into?</em></h2></div><a class="text-btn" href="#catalog">View all products →</a></div>
+      <div class="category-grid">
+        <button class="category-card cat-tech" data-category="Electronics"><span class="cat-number">01</span><span class="cat-emoji">⌁</span><b>Electronics</b><small>Smart ideas, better living</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-style" data-category="Fashion"><span class="cat-number">02</span><span class="cat-emoji">◈</span><b>Fashion</b><small>Everyday, elevated</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-home" data-category="Home & Living"><span class="cat-number">03</span><span class="cat-emoji">⌂</span><b>Home & Living</b><small>Make space feel like you</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-play" data-category="Sports & Outdoors"><span class="cat-number">04</span><span class="cat-emoji">✳</span><b>Sports & Outdoors</b><small>Go a little further</small><span class="cat-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog">
+      <div class="section-wrap">
+        <div class="section-heading catalog-heading"><div><div class="eyebrow">THE SHOWCASE EDIT</div><h2>Good finds, <em>right here.</em></h2><p class="muted">Explore the collection and find your next favorite.</p></div><div class="catalog-count"><b id="resultCount">12</b><span>CURATED PRODUCTS</span></div></div>
+        <div class="catalog-toolbar">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products, brands..." aria-label="Search products"><kbd>⌘ K</kbd></label>
+          <div class="filter-controls">
+            <select id="categoryFilter" aria-label="Filter by category"><option value="All">All categories</option><option>Electronics</option><option>Fashion</option><option>Books</option><option>Home & Living</option><option>Sports & Outdoors</option><option>Gaming</option></select>
+            <select id="stockFilter" aria-label="Filter by stock"><option value="All">Availability</option><option>In Stock</option><option>Limited Stock</option><option>Out of Stock</option></select>
+            <select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="rating">Top rated</option><option value="new">Newest</option></select>
+            <button class="view-toggle active" id="gridView" title="Grid view">▦</button>
+            <button class="view-toggle" id="listView" title="List view">☷</button>
+          </div>
+        </div>
+        <div class="active-filters" id="activeFilters"></div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>No products found</h3><p>Try another search or clear your filters.</p><button class="outline-btn" id="clearFilters">Clear filters</button></div>
+      </div>
+    </section>
+
+    <section class="feature-banner section-wrap">
+      <div class="feature-banner-copy"><div class="eyebrow light">THE SHOWCASE PROMISE</div><h2>Less scrolling.<br><em>More finding.</em></h2><p>We bring useful, interesting and beautifully made products together in one place. Browse with curiosity, compare with confidence.</p><a href="#catalog" class="light-btn">Find your next favorite <span>↗</span></a></div>
+      <div class="banner-art"><div class="banner-circle"></div><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=900&q=85" alt="Minimal lifestyle product arrangement"><div class="banner-sticker">THE<br>GOOD<br>STUFF ✳</div></div>
+    </section>
+
+    <section class="section-wrap brand-section" id="brands">
+      <div class="section-heading"><div><div class="eyebrow">THE NAMES BEHIND THE FINDS</div><h2>Brands worth <em>knowing.</em></h2></div><span class="muted">A few names in our collection</span></div>
+      <div class="brand-list"><span>SONORA<span class="brand-symbol">◉</span></span><span>north<span class="brand-symbol">✳</span></span><span class="brand-serif">Forma.</span><span>MONO<span class="brand-symbol">▰</span></span><span class="brand-serif">fieldnotes</span></div>
+    </section>
+
+    <section class="review-section" id="reviews">
+      <div class="section-wrap review-layout">
+        <div><div class="eyebrow">REAL WORDS, REAL PEOPLE</div><h2>Good things<br>get <em>talked about.</em></h2><p class="muted">See what shoppers think, or leave a review of your own.</p><button class="primary-btn" id="writeReviewBtn">Write a review <span>↗</span></button></div>
+        <div class="review-feature"><div class="review-stars">★★★★★</div><blockquote>“A refreshing way to discover products. I love being able to compare details without jumping between a dozen tabs.”</blockquote><div class="review-person"><div class="review-avatar">AR</div><span><b>Alex R.</b><small>Community member · Sample review</small></span></div><div class="review-pagination">01 <span></span> 03</div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap newsletter-section">
+      <div><div class="eyebrow">A LITTLE INSPIRATION, OCCASIONALLY</div><h2>Good finds in your <em>inbox.</em></h2><p class="muted">Get the latest additions and curated picks. No noise, just the good stuff.</p></div>
+      <form id="newsletterForm" class="newsletter-form"><input type="email" placeholder="Your email address" required aria-label="Email address"><button type="submit">Join the list <span>↗</span></button><small id="newsletterMsg">By subscribing, you agree to receive occasional updates.</small></form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main section-wrap"><div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">S</span><span>showcase<span class="brand-dot">.</span></span></a><p>Curiosity looks good on you.<br>Discover, compare and choose better.</p></div><div class="footer-col"><b>EXPLORE</b><a href="#catalog">All products</a><a href="#categories">Categories</a><a href="#brands">Brands</a><a href="#reviews">Reviews</a></div><div class="footer-col"><b>YOUR SPACE</b><a href="#" id="footerWishlist">Wishlist</a><a href="#" id="footerCompare">Compare products</a><a href="#" id="footerLogin">Sign in</a></div><div class="footer-col"><b>GET IN TOUCH</b><a href="mailto:hello@showcase.example">hello@showcase.example</a><a href="#contact">Product inquiries</a><span>Made for curious minds.</span></div></div>
+    <div class="footer-bottom section-wrap"><span>© 2026 ShowCase. Internship demonstration project.</span><span>DESIGNED WITH CURIOSITY ✳</span></div>
+  </footer>
+
+  <button class="compare-fab hidden" id="compareFab">Compare <b id="compareCount">0</b> <span>↗</span></button>
+
+  <!-- Product details -->
+  <div class="modal-backdrop" id="productModal"><div class="modal product-modal"><button class="modal-close" data-close="productModal">×</button><div id="productModalContent"></div></div></div>
+  <!-- Wishlist drawer -->
+  <div class="drawer-backdrop" id="wishlistDrawer"><aside class="drawer"><div class="drawer-head"><div><div class="eyebrow">SAVED FOR LATER</div><h3>Your wishlist <span id="drawerWishCount">0</span></h3></div><button class="modal-close" data-close="wishlistDrawer">×</button></div><div id="wishlistItems" class="drawer-items"></div><button class="outline-btn full-btn" id="continueShopping">Continue exploring</button></aside></div>
+  <!-- Compare modal -->
+  <div class="modal-backdrop" id="compareModal"><div class="modal compare-modal"><button class="modal-close" data-close="compareModal">×</button><div class="eyebrow">SIDE BY SIDE</div><h2>Compare your <em>shortlist.</em></h2><div id="compareContent"></div></div></div>
+  <!-- Login modal -->
+  <div class="modal-backdrop" id="loginModal"><div class="modal small-modal"><button class="modal-close" data-close="loginModal">×</button><div class="eyebrow">WELCOME TO SHOWCASE</div><h2>Your space, <em>your finds.</em></h2><form id="loginForm" class="stack-form"><label>Your name<input id="loginName" required placeholder="e.g. Alex"></label><label>Email address<input type="email" id="loginEmail" required placeholder="you@example.com"></label><button class="primary-btn full-btn" type="submit">Continue <span>↗</span></button><small>Demo sign-in only. No password or server authentication is used.</small></form></div></div>
+  <!-- Review modal -->
+  <div class="modal-backdrop" id="reviewModal"><div class="modal small-modal"><button class="modal-close" data-close="reviewModal">×</button><div class="eyebrow">COMMUNITY NOTES</div><h2>Share your <em>thoughts.</em></h2><form id="reviewForm" class="stack-form"><label>Product<select id="reviewProduct" required></select></label><label>Your name<input id="reviewName" required placeholder="Your name"></label><label>Rating<select id="reviewRating"><option value="5">★★★★★ — Excellent</option><option value="4">★★★★ — Great</option><option value="3">★★★ — Good</option><option value="2">★★ — Fair</option><option value="1">★ — Needs work</option></select></label><label>Your review<textarea id="reviewComment" required rows="3" placeholder="What did you think?"></textarea></label><button class="primary-btn full-btn" type="submit">Submit review <span>↗</span></button></form></div></div>
+  <!-- Contact inquiry modal -->
+  <div class="modal-backdrop" id="contactModal"><div class="modal small-modal"><button class="modal-close" data-close="contactModal">×</button><div class="eyebrow">LET'S TALK</div><h2>Product <em>inquiry.</em></h2><form id="contactForm" class="stack-form"><label>Your name<input required placeholder="Your name"></label><label>Email<input type="email" required placeholder="you@example.com"></label><label>Message<textarea required rows="4" placeholder="Tell us what you'd like to know..."></textarea></label><button class="primary-btn full-btn" type="submit">Send inquiry <span>↗</span></button></form></div></div>
+  <!-- Demo modal -->
+  <div class="modal-backdrop" id="demoModal"><div class="modal demo-modal"><button class="modal-close" data-close="demoModal">×</button><div class="eyebrow">PRODUCT IN ACTION</div><h2>See the details <em>come alive.</em></h2><div class="demo-screen"><div class="demo-play">▶</div><b>Interactive product demo</b><p>This demo area can host a product video or an interactive walkthrough.</p><span>VIDEO PLACEHOLDER</span></div></div></div>
+  <!-- Admin modal -->
+  <div class="modal-backdrop" id="adminModal"><div class="modal compare-modal"><button class="modal-close" data-close="adminModal">×</button><div class="eyebrow">ADMIN OVERVIEW · DEMO</div><h2>Catalog <em>dashboard.</em></h2><div id="adminStats" class="admin-stats"></div><div class="admin-actions"><button class="outline-btn" id="exportCsv">Export catalog CSV ↓</button><button class="outline-btn" id="exportJson">Export data JSON ↓</button></div><p class="muted tiny">This is a frontend-only demonstration dashboard. Changes are stored in this browser only.</p></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

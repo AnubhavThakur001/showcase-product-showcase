@@ -1,97 +1,66 @@
-# 🎧 ShowCase – Product Showcase Platform
+# ShowCase — Product Showcase Platform
 
-A modern, responsive product showcase website designed to present premium tech products with an elegant user interface and interactive features.
+**Internship task:** WD-SW-003  
+**Student code:** DAS-SW-003  
+**Company:** Data Alcott Systems  
+**Domain:** Product Showcase Technology
 
-## 🌐 About the Project
+## Project overview
+ShowCase is a responsive, frontend-only product discovery platform. Visitors can browse a product catalog, search and filter products, view product details, compare products, save a wishlist, read and submit reviews, and explore a product-demo area.
 
-ShowCase is a web-based product showcase platform built using HTML, CSS, and JavaScript. It provides users with a clean and engaging experience to explore products, view product details, and manage their favorite items.
+## Technologies
+- HTML5 for semantic page structure
+- CSS3 for responsive layout, visual design, animations and dark mode
+- Vanilla JavaScript for product data, filtering, comparison, wishlist, reviews and demo interactions
+- Browser localStorage for demo persistence
+- No database or backend is required.
 
-## ✨ Features
+## Features
+- Homepage hero, featured product and category cards
+- Product catalog with search, category and stock filters
+- Sorting by featured, price, rating and newest
+- Grid and list views
+- Product detail modal with image, features, specifications and reviews
+- Wishlist saved in localStorage
+- Side-by-side comparison (up to three products)
+- Review submission saved in localStorage
+- Product demo/video placeholder
+- Simulated sign-in and contact inquiry forms
+- Admin overview (press `Alt + A`)
+- CSV and JSON catalog export
+- Recently viewed product IDs are recorded in localStorage
+- Dark mode
+- Responsive mobile navigation and layout
 
-- Modern and responsive user interface
-- Premium Navy, Electric Blue & White color theme
-- Interactive product cards
-- Product details view
-- Product search functionality
-- Product filtering
-- Wishlist functionality
-- Product comparison
-- Dark mode support
-- Smooth animations and transitions
-- Responsive layout for desktop and mobile devices
+## Run locally
+1. Download or clone this repository.
+2. Keep `index.html`, `style.css` and `script.js` in the same folder.
+3. Open `index.html` in a modern browser.
 
-## 🎨 Color Palette
+No build tools or package installation are needed. Internet access is required for Google Fonts and remote Unsplash product images. The core layout and interactions run locally.
 
-| Color | Hex Code |
-|---|---|
-| Navy | `#0F172A` |
-| Electric Blue | `#2563EB` |
-| Background White | `#F8FAFC` |
+## Deploy
+### GitHub Pages
+1. Create a **public** GitHub repository, for example `product-showcase-platform`.
+2. Upload all project files and commit them.
+3. Open repository **Settings → Pages**.
+4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+5. Wait for the published URL to appear in the Pages section.
 
-## 🛠️ Technologies Used
+### Netlify
+Drag the project folder into Netlify's manual deploy area, or connect the GitHub repository.
 
-- HTML5
-- CSS3
-- JavaScript
-- LocalStorage
+## Admin demo
+Press **Alt + A** to open the demo admin overview. It shows catalog totals and provides CSV/JSON export. It is a client-side demonstration, not a secure production admin system.
 
-## 📂 Project Structure
+## Important demo limitations
+This is intentionally a frontend-only internship project. Sign-in, contact inquiry and newsletter forms are simulated in the browser; they do not send data to a server or authenticate real users. Product, wishlist and review data are sample/demo data.
 
-```text
-ShowCase/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-├── assets/
-│   └── images/
-│
-└── other project files
-```
+## Internship task link
+https://www.freeinternships.in/blog/
 
-## 🚀 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/showcase-product-showcase.git
-```
-
-### 2. Open Project
-
-Navigate to the project folder.
-
-### 3. Run the Website
-
-Open `index.html` in your browser.
-
-No additional installation is required.
-
-## 📱 Responsive Design
-
-The website is designed to work across:
-- Desktop computers
-- Laptops
-- Tablets
-- Mobile devices
-
-## 🎯 Project Objective
-
-The objective of this project is to develop an attractive and user-friendly product showcase platform while demonstrating practical front-end web development skills.
-
-## 👨‍💻 Author
-
-**Yogesh Soni**
-
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-
-## 📄 License
-
-This project is created for educational and portfolio purposes.
-
----
-
-⭐ If you like this project, consider giving it a star on GitHub!
-
-**Built with ❤️ using HTML, CSS & JavaScript.**
+## Submission placeholders
+- GitHub repository: Add your public repository URL here.
+- Live website: Add your GitHub Pages / Netlify / Vercel URL here.
+- YouTube demo: Add your public or unlisted video URL here.
+- Blog submission: Add your published task post URL here.
